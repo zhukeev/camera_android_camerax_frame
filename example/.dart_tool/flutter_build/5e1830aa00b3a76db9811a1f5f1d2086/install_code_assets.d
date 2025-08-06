@@ -1,0 +1,1 @@
+ /Users/argenzhukeev/projects/camera_android_camerax_frame/example/.dart_tool/flutter_build/5e1830aa00b3a76db9811a1f5f1d2086/native_assets.json: 
