@@ -1,0 +1,25 @@
+name: camera_android_camerax_frame_example
+description: Demonstrates how to use the camera_android_camerax plugin.
+publish_to: 'none'
+
+environment:
+  sdk: ^3.7.0
+  flutter: ">=3.29.0"
+
+dependencies:
+  camera_android_camerax_frame:
+    path: ../
+  camera_platform_interface_frame: ^2.10.7
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  espresso: ^0.4.0
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
